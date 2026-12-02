@@ -1,0 +1,83 @@
+# Orders
+
+**Sidebar:** Business → Orders · **URL:** `/orders`, `/orders/[id]` · **Module:** Orders (the Order page also opens with Payments, Fulfilment or Returns) · **Who:** Staff and Managers
+
+Orders are placed by Customers on the storefront and shown here as the store has them. Staff never create Orders; the one exception is the ₱0 Replacement Order a Manager approves on a Return.
+
+![Orders list](images/orders/orders-list.png)
+
+## The list
+
+- Header buttons: **ID checks** (Managers, opens Approvals) and **Products**.
+- **Tabs:** All, Placed, Confirmed, Awaiting payment, Paid, Preparing, Dispatched, Delivered, Received, Cancelled, Returned, Cancel requests.
+- **Search** by Order no., customer or product; filter by **Payment** and **Status**.
+- If you hold Fulfilment, a row's status pill is also a button that opens the next move.
+- COD flags show on rows so you know to double-check.
+
+### Card view
+
+Switch with the list/card toggle (your choice is remembered). Cards are grouped **To pack → Preparing → Out for delivery → Completed** (Completed shows the last 7 days). Each card's button opens its next move. Dragging a card to the next column only opens that move's confirm dialog. *What each move does* explains every step.
+
+![Orders card view](images/orders/orders-board.png)
+
+## The Order page
+
+![Order detail as Manager](images/orders/order-detail-manager.png)
+
+Cards: **Order status** progress, **Items** (with stock reserved), **Payment**, **Senior/PWD discount**, **Returns**, **Customer**, **Delivery address**, **Lalamove booking**, **Packing** and **Delivery photo**. A Replacement Order says which Order and Return it replaces.
+
+## Confirming a Cash on Delivery Order
+
+Online (GCash, Maya, bank) Orders are paid on Xendit at checkout; they show *Waiting for the Customer to pay through Xendit…* until paid and **never need Staff to confirm them**.
+
+For a COD Order:
+
+1. Click **Confirm** (or **Confirm free delivery**).
+2. The dialog shows the Order, the **COD flags** and the **Delivery fee to charge**. If the Customer saw a live Lalamove quote at checkout, the fee is **locked** at that amount.
+3. Check the total: Subtotal − Approved discount + Delivery fee = Total.
+4. If there are flags, choose what to do:
+   - *Call to confirm, then confirm the order*
+   - *Ask the customer to pay by GCash first* (leaves the Order as it is)
+   - *Confirm as is*
+5. **Confirm order**. The Customer is emailed.
+
+This waits for the server (a spinner shows); it is never optimistic because the Customer is told.
+
+### COD flags
+
+Flags are *reasons to double-check, not a verdict*. The Customer is never told. The rules (switchable in [[Commerce Settings]]):
+
+- First order
+- First order over a set amount
+- Phone refused an earlier Order
+- Earlier failed delivery
+
+## Rejecting or cancelling
+
+| Situation | Staff | Manager |
+|---|---|---|
+| Placed, not yet quoted | **Reject** with a reason | same |
+| Unpaid | **Cancel order** | same |
+| **Paid** (cancelling refunds it) | **Request approval…** with a reason | **Cancel and refund** — refunds through Xendit in the Manager's name |
+| Dispatched | **Request approval…** | **Cancel order…**, then **Review cancellation…** and **Refund and settle stock…** (restock or write off) |
+
+A cancelled paid Order shows its refund status and links to [[Transactions]]. If the refund never started, Managers get **Start refund**.
+
+## Customer cancel requests
+
+When a Customer asks to cancel, all other actions pause and the Order shows *Customer asked to cancel*. Anyone with Orders uses **Review cancel request…**:
+
+- **Approve** — cancel the Order and release its stock;
+- **Decline** — the Order carries on (give a reason the Customer will see).
+
+## Senior/PWD Orders
+
+If the Customer's Senior/PWD ID is waiting for review, the Order cannot be confirmed or quoted yet. Staff see that a Manager reviews the ID; Managers get **Review the ID**. See [[Senior PWD Discount]].
+
+## Fulfilment on the Order page
+
+With the Fulfilment Module you can **Print packing slip**, **Pack order**, **Mark as dispatched** and **Mark as delivered** here too. See [[Delivery]] for each step, and the **Failed delivery** page.
+
+## Emails that failed
+
+If the store could not send an Order email, a **Resend … email** button appears.
