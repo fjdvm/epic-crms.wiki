@@ -56,8 +56,8 @@ Flags are *reasons to double-check, not a verdict*. The Customer is never told. 
 
 | Situation | Staff | Manager |
 |---|---|---|
-| Placed, not yet quoted | **Reject** with a reason | same |
-| Unpaid | **Cancel order** | same |
+| Placed, not yet quoted | **Request approval to reject…** with a reason; the Order stays placed until a Manager approves | **Reject** with a reason |
+| Unpaid | **Request approval to cancel…** with a reason | **Cancel order** |
 | **Paid** (cancelling refunds it) | **Request approval…** with a reason | **Cancel and refund** — refunds through Xendit in the Manager's name |
 | Dispatched | **Request approval…** | **Cancel order…**, then **Review cancellation…** and **Refund and settle stock…** (restock or write off) |
 

@@ -34,6 +34,7 @@ Staff do the shop's daily work: anything that is easy to undo.
 
 When Staff try something that needs a Manager, they see **Request approval…** in place of the button. They give a reason, and the request goes to [[Approvals]]. Examples:
 
+- rejecting a placed Order or cancelling an **unpaid** one (since 4 Dec 2026)
 - cancelling a **paid** Order (it refunds the money)
 - cancelling after dispatch
 - writing off damaged or undelivered stock
@@ -47,7 +48,7 @@ When Staff try something that needs a Manager, they see **Request approval…** 
 
 Everything Staff can do, plus:
 
-- **Approves** anything involving money, removing stock, overriding an AI warning, or moving someone else's work: refunds, cancelling after dispatch, replacements, write-offs, refund destinations, shop prices and Senior/PWD ID checks. **One Manager-level approval is final at any amount.** There is no separate CEO step; a request left from the old CEO step can be finished by any Manager.
+- **Approves** anything involving money, removing stock, overriding an AI warning, or moving someone else's work: refunds, rejecting or cancelling any Order, replacements, write-offs, refund destinations, shop prices and Senior/PWD ID checks. **One Manager-level approval is final at any amount.** There is no separate CEO step; a request left from the old CEO step can be finished by any Manager.
 - **Tickets:** reassign a Ticket, move all of an absent teammate's Tickets at once, take or send back escalations.
 - **Reports:** Delivery reports, Ticket reports, Order assistant results.
 - **Management:** [[Approvals]] and [[Commerce Settings]], while they hold the Management Module.
