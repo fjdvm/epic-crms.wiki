@@ -4,6 +4,7 @@ The owner's decisions that shape CREOMS, newest first. Each one is reflected in 
 
 | Date | Decision | See |
 |---|---|---|
+| 4 Dec 2026 | **Store pickup hidden** on the storefront (FAQ and product page); checkout is delivery-only. The FAQ, Terms, Privacy and Return & Refund pages were rewritten for the current workflow (storefront PR #419). | [[Returns Policy]] |
 | 4 Dec 2026 | **Rejecting or cancelling any Order is a Manager decision.** Staff send "Request approval" with a reason; the Order stays as it is until a Manager approves (#864). | [[Orders]] |
 | 2 Dec 2026 | The Return page offers only **Refund through Xendit**; a refund Xendit cannot send is recorded by hand only on Transactions. | [[Refunds]] |
 | 1 Dec 2026 | Payment accounts and method switches are **hidden from Commerce Settings** (code and saved rows kept). | [[Commerce Settings]] |
