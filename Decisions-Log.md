@@ -4,6 +4,7 @@ The owner's decisions that shape CREOMS, newest first. Each one is reflected in 
 
 | Date | Decision | See |
 |---|---|---|
+| 6 Dec 2026 | **Failed Lalamove deliveries:** a failure after pickup is recorded by itself, opens a Ticket and alerts Fulfilment and every Manager-level person. The Customer chooses a refund (a Manager approves; delivery fee kept) or a redelivery, paid by a Xendit link a Manager sends. Emails follow Lalamove's events only. A manual booking is marked delivered with the courier's link, not a photo; Lalamove's are marked by Lalamove (#904, storefront #484). | [[Delivery]] |
 | 6 Dec 2026 | **A Customer's Cancel follows the phase:** in To pay it cancels at once; in To ship it is a request that only a Manager decides, and the Managers are emailed (approving refunds a paid Order through Xendit); from To receive on, the Customer cannot cancel. A late Xendit payment is checked with Xendit when the Customer comes back, so a paid Order still moves to To ship. | [[Orders]] |
 | 6 Dec 2026 | **Order phases in both apps:** To pay, To ship, To receive, Completed, Failed, Cancelled, Returns, All, worked out from the status and never stored. Cash on Delivery waits in To pay until Staff confirm it. The storefront adds To rate; Delivery has no To pay (#896, storefront #469). | [[Orders]] |
 | 4 Dec 2026 | **Store pickup hidden** on the storefront (FAQ and product page); checkout is delivery-only. The FAQ, Terms, Privacy and Return & Refund pages were rewritten for the current workflow (storefront PR #419). | [[Returns Policy]] |
