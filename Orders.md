@@ -9,14 +9,15 @@ Orders are placed by Customers on the storefront and shown here as the store has
 ## The list
 
 - Header buttons: **ID checks** (Managers, opens Approvals) and **Products**.
-- **Tabs:** All, Placed, Confirmed, Awaiting payment, Paid, Preparing, Dispatched, Delivered, Received, Cancelled, Returned, Cancel requests.
+- **Tabs:** To pay, To ship, To receive, Completed, Failed, Cancelled, Returns, All (the Order phases, the same names the Customer sees). **Cancel requests** is a filter link beside the tabs.
+- **Phases:** To pay is an unpaid GCash, Maya or bank Order, or a Cash on Delivery Order waiting for Staff to confirm it. To ship is paid (or Cash on Delivery confirmed) and shows its step, To pack then Packed. To receive is on the way or ready for pickup. Failed has a failed delivery not yet rebooked.
 - **Search** by Order no., customer or product; filter by **Payment** and **Status**.
 - If you hold Fulfilment, a row's status pill is also a button that opens the next move.
 - COD flags show on rows so you know to double-check.
 
 ### Card view
 
-Switch with the list/card toggle (your choice is remembered). Cards are grouped **To pack → Preparing → Out for delivery → Completed** (Completed shows the last 7 days). Each card's button opens its next move. Dragging a card to the next column only opens that move's confirm dialog. *What each move does* explains every step.
+Switch with the list/card toggle (your choice is remembered). Cards are grouped **To pay → To ship → To receive → Completed** on All (Completed shows the last 7 days); the other tabs show one grid. A Cash on Delivery card in To pay links to Confirm order; each other card's button opens its next move. Dragging a card to the next column only opens that move's confirm dialog. *What each move does* explains every step.
 
 ![Orders card view](images/orders/orders-board.png)
 

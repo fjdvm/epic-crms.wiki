@@ -8,9 +8,9 @@ Every delivery and where it is now: packing, dispatching, the courier, and proof
 
 ## The list and the board
 
-- Tabs: All active, To pack, Preparing, Out for delivery, Failed, Completed, All.
+- Tabs: All active, To ship, To receive, Failed, Completed, Cancelled, Returns, All. Nothing on Delivery is To pay.
 - Columns: Order, Customer, Items, Courier, Rider, Status, Updated. The status pill is the button for the next move.
-- **Card view** groups deliveries into To pack → Preparing → Out for delivery → Completed, with the next move on each card.
+- **Card view** groups deliveries into To ship → To receive → Completed, with the next move on each card (To ship shows To pack or Packed).
 
 ![Delivery card view](images/delivery/delivery-board.png)
 

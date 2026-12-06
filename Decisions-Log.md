@@ -4,6 +4,7 @@ The owner's decisions that shape CREOMS, newest first. Each one is reflected in 
 
 | Date | Decision | See |
 |---|---|---|
+| 6 Dec 2026 | **Order phases in both apps:** To pay, To ship, To receive, Completed, Failed, Cancelled, Returns, All, worked out from the status and never stored. Cash on Delivery waits in To pay until Staff confirm it. The storefront adds To rate; Delivery has no To pay (#896, storefront #469). | [[Orders]] |
 | 4 Dec 2026 | **Store pickup hidden** on the storefront (FAQ and product page); checkout is delivery-only. The FAQ, Terms, Privacy and Return & Refund pages were rewritten for the current workflow (storefront PR #419). | [[Returns Policy]] |
 | 4 Dec 2026 | **Rejecting or cancelling any Order is a Manager decision.** Staff send "Request approval" with a reason; the Order stays as it is until a Manager approves (#864). | [[Orders]] |
 | 2 Dec 2026 | The Return page offers only **Refund through Xendit**; a refund Xendit cannot send is recorded by hand only on Transactions. | [[Refunds]] |
