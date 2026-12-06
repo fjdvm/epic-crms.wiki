@@ -16,6 +16,7 @@ Everything waiting for a person: ID checks, refunds, cancellations, write-offs, 
 | Type | Comes from |
 |---|---|
 | Cancel and refund paid order | Orders |
+| Customer asked to cancel | The storefront, when a Customer cancels a To ship Order (Managers are emailed) |
 | Cancel after dispatch · Cancellation refund and stock | Orders / Delivery |
 | Approve return · Reject return · Refund · Replacement · Decide return | Returns |
 | Extend return window · Change refund destination | Returns |

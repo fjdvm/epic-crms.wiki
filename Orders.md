@@ -66,10 +66,20 @@ A cancelled paid Order shows its refund status and links to [[Transactions]]. If
 
 ## Customer cancel requests
 
-When a Customer asks to cancel, all other actions pause and the Order shows *Customer asked to cancel*. Anyone with Orders uses **Review cancel request…**:
+What a Customer's **Cancel** does depends on the Order's phase (owner's decision, 6 Dec 2026):
 
-- **Approve** — cancel the Order and release its stock;
-- **Decline** — the Order carries on (give a reason the Customer will see).
+| Phase | What happens |
+|---|---|
+| **To pay** | The Order is cancelled at once on the storefront. Nothing was paid, so nobody needs to decide. |
+| **To ship** | A cancel request. Packing and shipping pause, and the Order shows *Customer asked to cancel · a Manager decides*. Every Manager holding Orders gets a Portal notice and an email. |
+| **To receive** onward | The Customer cannot cancel. A problem after delivery is a Return. |
+
+Only a **Manager** decides a request, with **Review cancel request…** on the Order or on [[Approvals]]:
+
+- **Approve**: cancel the Order and release its stock. A paid Order is refunded through Xendit under the Manager's name; see [[Refunds]].
+- **Decline**: the Order carries on. Give a reason the Customer will see.
+
+The Customer can withdraw a waiting request.
 
 ## Senior/PWD Orders
 
